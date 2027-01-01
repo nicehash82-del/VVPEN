@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VVPEN VPN</string>
+    <string name="connect">Connect</string>
+    <string name="disconnect">Disconnect</string>
+    <string name="server_label">Server</string>
+    <string name="status_loading">Loading servers…</string>
+    <string name="status_ready">Ready to connect</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_no_servers">No servers available</string>
+    <string name="status_permission_denied">VPN permission denied</string>
+    <string name="notification_channel">VPN connection</string>
+</resources>
